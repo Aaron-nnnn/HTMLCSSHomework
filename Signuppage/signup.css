@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins" ,sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    background: url(images/SL-010720-26810-50.jpg) no-repeat;
+    background-position: center;
+}
+
+.layout{
+    width: 420px;
+    height: 400%;
+}
+
+.layout h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+.inputbox input{
+    border-radius: 40px;
+    padding: 5px;
+    background: transparent;
+}
+
+button{
+    width: 110px;
+    height: 30px;
+    background: palevioletred;
+    border-radius: 40px;
+}
+
+.termscondition a{
+    font-size: 12px;
+}
+
+.termscondition label{
+    font-size: 12px;
+}
